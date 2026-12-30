@@ -8,7 +8,7 @@ on:
         description: Machine to use
         type: choice
         default: ubuntu-24.04
-        options: [ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm, windows-latest, macos-latest]
+        options: [ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm, windows-latest, macos-latest, laptop-once]
 permissions:
   contents: read
   pages: write
