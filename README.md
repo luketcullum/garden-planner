@@ -11,3 +11,4 @@ Plants and notes are saved only on the device. If weather is turned on, a rounde
 is sent from the device to [Open-Meteo](https://open-meteo.com/).
 
 To try it on a computer: `python3 -m http.server`, then open <http://localhost:8000>.
+r
