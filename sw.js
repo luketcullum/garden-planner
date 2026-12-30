@@ -1,5 +1,5 @@
 /* Keeps the app working offline. Change VERSION whenever any file changes. */
-const VERSION = 'garden-1';
+const VERSION = 'garden-2';
 const FILES = ['./', 'index.html', 'styles.css', 'crops.js', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
